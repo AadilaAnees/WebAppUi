@@ -1,0 +1,261 @@
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #FFFFFF;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 430px;
+    margin: 0 auto;
+}
+
+.register-screen {
+    width: 430px;
+    height: 932px;
+    background-color: #FFFFFF;
+    position: relative;
+    padding: 0;
+    overflow: hidden;
+}
+
+/* Header */
+.header {
+    position: absolute;
+    top: 68px;
+    left: 20px;
+    width: 335px;
+    height: 42px;
+}
+
+.back-button {
+    position: absolute;
+    top: 9px;
+    left: 0;
+    width: 24px;
+    height: 24px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.back-button svg {
+    width: 18px;
+    height: 15px;
+}
+
+/* Headline Section */
+.headline-section {
+    position: absolute;
+    top: 134px;
+    left: 20px;
+    width: 393px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.main-title {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 1.3;
+    color: #0F1121;
+    width: 340px;
+    margin: 0;
+}
+
+.description {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 1.2;
+    color: #67697A;
+    width: 382px;
+    margin: 0;
+}
+
+/* Form Section */
+.form-section {
+    position: absolute;
+    top: 257px;
+    left: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-label {
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 1.3;
+    color: #0F1121;
+    margin: 0;
+}
+
+.input-container {
+    position: relative;
+    width: 391px;
+    height: 48px;
+}
+
+.input-container.address-input {
+    width: 388px;
+}
+
+.form-input {
+    width: 100%;
+    height: 48px;
+    background-color: #F3F3FA;
+    border: 1px solid #F3F3FA;
+    border-radius: 12px;
+    padding: 15px 16px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 1.6;
+    color: #67697A;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+.form-input:focus {
+    border-color: #236CEF;
+}
+
+.form-input::placeholder {
+    color: #67697A;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+/* Location Icon */
+.location-icon {
+    position: absolute;
+    top: 14px;
+    right: 16px;
+    width: 20px;
+    height: 20px;
+    opacity: 0.46;
+}
+
+.location-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Button Section */
+.button-section {
+    position: absolute;
+    top: 820px;
+    left: 25px;
+    width: 380px;
+    height: 50px;
+}
+
+.register-button {
+    width: 380px;
+    height: 50px;
+    background-color: #236CEF;
+    border: none;
+    border-radius: 15px;
+    color: #FFFFFF;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 1.625;
+    letter-spacing: -0.01em;
+    text-align: center;
+    cursor: pointer;
+    box-shadow: 0px 26px 60px 0px rgba(141, 155, 170, 0.05);
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.register-button:hover {
+    background-color: #1e5bd1;
+    transform: translateY(-1px);
+}
+
+.register-button:active {
+    transform: translateY(0);
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 430px) {
+    .container {
+        padding: 0 10px;
+    }
+    
+    .register-screen {
+        width: 100%;
+        min-height: 100vh;
+    }
+    
+    .headline-section {
+        width: calc(100% - 40px);
+    }
+    
+    .main-title {
+        width: 100%;
+    }
+    
+    .description {
+        width: 100%;
+    }
+    
+    .input-container {
+        width: 100%;
+    }
+    
+    .input-container.address-input {
+        width: 100%;
+    }
+    
+    .button-section {
+        width: calc(100% - 50px);
+    }
+    
+    .register-button {
+        width: 100%;
+    }
+}
+
+/* Focus states for accessibility */
+.back-button:focus {
+    outline: 2px solid #236CEF;
+    outline-offset: 2px;
+    border-radius: 4px;
+}
+
+.register-button:focus {
+    outline: 2px solid #1e5bd1;
+    outline-offset: 2px;
+}
+
+.form-input:focus {
+    box-shadow: 0 0 0 3px rgba(35, 108, 239, 0.1);
+}

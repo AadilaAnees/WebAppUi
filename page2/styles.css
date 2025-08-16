@@ -1,0 +1,239 @@
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+/* Welcome Screen Container */
+.welcome-screen {
+    width: 430px;
+    height: 932px;
+    position: relative;
+    background: #FFFFFF;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+/* Background Image */
+.background-image {
+    position: absolute;
+    top: -14px;
+    left: -143px;
+    width: 715.68px;
+    height: 904.78px;
+    z-index: 1;
+}
+
+.background-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Bottom Sheet */
+.bottom-sheet {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 430px;
+    height: 431px;
+    background: #FFFFFF;
+    border-radius: 20px 20px 0 0;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 34px 20px 8px;
+    gap: 33px;
+}
+
+/* Content Container */
+.content-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    width: 100%;
+}
+
+/* Notification Bell */
+.notification-bell {
+    width: 80px;
+    height: 113px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.notification-bell img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Title & Description */
+.title-desc {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    text-align: center;
+}
+
+.main-title {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 1.3;
+    text-align: center;
+    color: #0F1121;
+    margin: 0;
+}
+
+.description {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 1.6;
+    text-align: center;
+    color: #67697A;
+    width: 319px;
+    margin: 0;
+    margin-bottom: 16px;
+}
+
+/* Selection Frame */
+.selection-frame {
+    width: 200px; /* Adjust width as needed */
+    height: 46px;
+    border: 1px solid #EDEDED;
+    border-radius: 20px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.pradeshiya-sabha-dropdown {
+    width: 100%;
+    padding: 10px 15px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    color: #171717;
+    border: none;
+    background: white;
+    appearance: none; /* Removes default dropdown arrow */
+    cursor: pointer;
+}
+
+/* Custom dropdown arrow */
+.selection-frame::after {
+    content: '▼';
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 12px;
+    color: #67697A;
+    pointer-events: none;
+}
+
+.location-text {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.city-name {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 1.2;
+    color: #171717;
+}
+
+
+
+.radio-button img {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+}
+
+/* Get Started Button */
+.get-started-btn {
+    width: 335px;
+    height: 52px;
+    background: #4A68FF;
+    border-radius: 15px;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+.get-started-btn:hover {
+    background: #3A58EF;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(74, 104, 255, 0.3);
+}
+
+.get-started-btn:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 6px rgba(74, 104, 255, 0.2);
+}
+
+.get-started-btn {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 1.3;
+    color: #FFFFFF;
+}
+
+/* Responsive Design */
+@media (max-width: 430px) {
+    .welcome-screen {
+        width: 100vw;
+        height: 100vh;
+    }
+    
+    .bottom-sheet {
+        width: 100%;
+    }
+    
+    .background-image {
+        left: -143px;
+        width: calc(100vw + 286px);
+    }
+}
+
+@media (min-width: 431px) {
+    .welcome-screen {
+        box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+        border-radius: 0 0 20px 20px;
+    }
+}
+
+/* Additional styling for better visual appeal */
+.selection-frame:hover {
+    border-color: #4A68FF;
+    transition: border-color 0.3s ease;
+}
+
+.radio-button:hover {
+    transform: scale(1.05);
+    transition: transform 0.2s ease;
+}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phone Number - Get Started</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="main-frame">
+            <!-- Header with Back Button -->
+            <div class="heading">
+                <div class="back-button">
+                    <img src="back-arrow.svg" alt="Back" class="back-icon">
+                </div>
+            </div>
+
+            <!-- Headline & Description -->
+            <div class="headline-section">
+                <h1 class="title">Get Started</h1>
+                <p class="description">
+                    Please enter your mobile number. If you already have an account, you'll be logged in; otherwise, we'll guide you through the registration process.
+                </p>
+            </div>
+
+            <!-- Form Section -->
+            <div class="form-section">
+                <div class="form-container">
+                    <label class="phone-label">Phone Number</label>
+                    <div class="input-container">
+                        <div class="input-background"></div>
+                        <div class="input-content">
+                            <input type="tel" class="phone-input" value="0XXXXXXXXX" placeholder="Enter phone number">
+                        </div>
+                    </div>
+                </div>
+                
+                <button class="next-button" onclick="handleNext()">
+                    Next
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

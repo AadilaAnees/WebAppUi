@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Language Selection</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Background Image -->
+        <div class="background-image">
+            <img src="images/background.png" alt="Background">
+        </div>
+        
+        <!-- Bottom Sheet -->
+        <div class="bottom-sheet">
+            <!-- Language Icon -->
+            <div class="language-icon">
+                <img src="images/language-icon.png" alt="Language Icon">
+            </div>
+            
+            <!-- Content Frame -->
+            <div class="content-frame">
+                <!-- Title & Description -->
+                <div class="title-section">
+                    <h1 class="title">Select the Language</h1>
+                    <p class="description">Please select your language to proceed.</p>
+                    
+                    <!-- Language Selection Frame -->
+                    <div class="language-selection">
+    <select id="language-dropdown" class="language-dropdown">
+        <option value="" disabled selected>Select Language</option>
+        <option value="en">English</option>
+        <option value="si">Sinhala</option>
+        <option value="ta">Tamil</option>
+    </select>
+</div>
+                </div>
+                
+                <!-- Next Button -->
+                <button class="next-button" onclick="handleNext()">
+                    Next
+                </button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

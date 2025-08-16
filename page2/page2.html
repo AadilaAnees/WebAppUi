@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Pradeshiya Sabha - Welcome</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="welcome-screen">
+        <!-- Background Image -->
+        <div class="background-image">
+            <img src="images/background-image.png" alt="Background">
+        </div>
+        
+        <!-- Bottom Sheet -->
+        <div class="bottom-sheet">
+            <div class="content-container">
+                <!-- Notification Bell -->
+                <div class="notification-bell">
+                    <img src="images/notification-bell.png" alt="Notification Bell">
+                </div>
+                
+                <!-- Title & Description -->
+                <div class="title-desc">
+                    <h1 class="main-title">Welcome to Online Pradeshiya Sabha</h1>
+                    <p class="description">Please select your Pradeshiya Sabha Division.</p>
+                    
+                    <!-- Selection Frame -->
+                    <div class="selection-frame">
+    <select id="pradeshiya-sabha-dropdown" class="pradeshiya-sabha-dropdown">
+        <option value="" disabled selected>Select Division</option>
+        <option value="colombo">Colombo</option>
+        <option value="kandy">Kandy</option>
+        <option value="kelaniya">Kelaniya</option>
+        <option value="gampaha">Gampaha</option>
+        <option value="kalutara">Kalutara</option>
+        <option value="matale">Matale</option>
+    </select>
+</div>
+                </div>
+                
+                <!-- Get Started Button -->
+                <button class="get-started-btn" onclick="handleGetStarted()">
+                    Get Started
+                </button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
